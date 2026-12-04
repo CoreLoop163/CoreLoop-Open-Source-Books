@@ -81,3 +81,32 @@ int main() {
 
     return 0;
 }
+
+
+
+// 参考代码如下：
+//bool DeleteValue(LinkList L, int e) {
+//    // 还没删除过节点
+//    bool deleted = false;
+//    ListNode* pre = L;          // 当前“检查”的节点的前驱节点
+//    ListNode* cur = L->next_node; // 当前“检查”的节点
+//    while (cur != NULL) {
+//        if (cur->data == e) {
+//            ListNode* temp = cur;
+//            // 重构链条
+//            pre->next_node = cur->next_node;
+//            // 推移cur指针，准备检查下一个节点
+//            cur = cur->next_node;
+//            // 释放删除节点
+//            free(temp);
+//            deleted = true;
+//        }
+//        else {
+//            // 当前节点不是目标节点
+//            // 前驱和当前节点同时后移, 继续检查下一个节点
+//            pre = cur;
+//            cur = cur->next_node;
+//        }
+//    }
+//    return deleted;
+//}
